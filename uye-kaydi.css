@@ -1,0 +1,260 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #090d09;
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* ÜST MENÜ */
+
+.register-header {
+    height: 76px;
+    padding: 0 6.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080b08;
+    border-bottom: 1px solid #242a20;
+}
+
+.logo {
+    font-family: 'Manrope', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    color: #fff;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #baff00;
+}
+
+.register-header nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.register-header nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.register-header nav a:hover,
+.register-header nav a.active {
+    color: #baff00;
+}
+
+/* ARKA PLAN VE ANA ALAN */
+
+.register-main {
+    min-height: calc(100vh - 76px);
+    padding: 55px 6.5%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, .76), rgba(0, 0, 0, .82)),
+        url("images/salon-arka-plan.jpg") center/cover no-repeat;
+}
+
+/* KAYIT KARTI */
+
+.register-card {
+    width: 520px;
+    max-width: 100%;
+    background: #101610;
+    border: 1px solid #baff00;
+    padding: 38px 42px 28px;
+}
+
+.register-label {
+    color: #baff00;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.register-card h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 38px;
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.register-description {
+    color: #bfc5bc;
+    font-size: 11px;
+    margin-bottom: 29px;
+}
+
+/* FORM ALANLARI */
+
+.form-row {
+    display: flex;
+    gap: 13px;
+}
+
+.form-row .form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    color: #e1e5df;
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 46px;
+    padding: 0 12px;
+    background: #0a100b;
+    border: 1px solid #d0d4cf;
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #baff00;
+}
+
+.form-group input::placeholder {
+    color: #777e75;
+}
+
+.required-note {
+    color: #aeb5a9;
+    font-size: 9px;
+    margin-top: -5px;
+    margin-bottom: 10px;
+}
+
+/* GİZLİLİK ONAYI */
+
+.privacy {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #c4cbc0;
+    font-size: 9px;
+    margin-bottom: 16px;
+}
+
+.privacy input {
+    accent-color: #baff00;
+}
+
+/* KAYIT BUTONU */
+
+.register-button {
+    width: 100%;
+    height: 48px;
+    background: #baff00;
+    border: none;
+    color: #101510;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.register-button:hover {
+    background: #d0ff45;
+}
+
+/* GİRİŞ YÖNLENDİRMESİ */
+
+.login-link {
+    text-align: center;
+    margin-top: 18px;
+    color: #c4cbc0;
+    font-size: 10px;
+}
+
+.login-link a {
+    color: #baff00;
+    text-decoration: none;
+    font-weight: 800;
+    margin-left: 16px;
+}
+
+.message {
+    background: #26321d;
+    border-left: 3px solid #baff00;
+    padding: 10px;
+    margin-bottom: 15px;
+    color: #fff;
+    font-size: 12px;
+}
+
+/* MOBİL UYUMLULUK */
+
+@media (max-width: 800px) {
+
+    .register-header {
+        height: auto;
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .register-header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .register-main {
+        min-height: calc(100vh - 110px);
+        padding: 30px 5%;
+        justify-content: center;
+    }
+
+    .register-card {
+        padding: 30px 24px;
+    }
+
+    .register-card h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .register-card {
+        padding: 25px 18px;
+    }
+
+    .register-card h1 {
+        font-size: 27px;
+    }
+}

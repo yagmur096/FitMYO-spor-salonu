@@ -1,0 +1,241 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #090d09;
+    color: white;
+    min-height: 100vh;
+}
+
+/* ÜST MENÜ */
+
+.login-header {
+    height: 76px;
+    padding: 0 6.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080b08;
+    border-bottom: 1px solid #242a20;
+}
+
+.logo {
+    font-family: 'Manrope', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #baff00;
+}
+
+.login-header nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.login-header nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.login-header nav a:hover,
+.login-header nav a.active {
+    color: #baff00;
+}
+
+/* ARKA PLAN */
+
+.login-main {
+    min-height: calc(100vh - 76px);
+    padding: 55px 6.5%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, .76), rgba(0, 0, 0, .82)),
+        url("images/salon-arka-plan.jpg") center/cover no-repeat;
+}
+
+/* GİRİŞ KARTI */
+
+.login-card {
+    width: 470px;
+    max-width: 100%;
+    background: #101610;
+    border: 1px solid #baff00;
+    padding: 45px 42px 35px;
+}
+
+.login-label {
+    color: #baff00;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.login-card h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 42px;
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.login-description {
+    color: #bfc5bc;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* FORM */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #e1e5df;
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 49px;
+    padding: 0 14px;
+    background: #0a100b;
+    border: 1px solid #d0d4cf;
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #baff00;
+}
+
+.form-group input::placeholder {
+    color: #777e75;
+}
+
+/* ŞİFREMİ UNUTTUM */
+
+.forgot-password {
+    text-align: right;
+    margin-top: -5px;
+    margin-bottom: 24px;
+}
+
+.forgot-password a {
+    color: #baff00;
+    font-size: 11px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* GİRİŞ BUTONU */
+
+.login-button {
+    width: 100%;
+    height: 49px;
+    background: #baff00;
+    border: none;
+    color: #101510;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.login-button:hover {
+    background: #d0ff45;
+}
+
+/* KAYIT YÖNLENDİRMESİ */
+
+.register-link {
+    text-align: center;
+    margin-top: 23px;
+    color: #c4cbc0;
+    font-size: 11px;
+}
+
+.register-link a {
+    color: #baff00;
+    text-decoration: none;
+    font-weight: 800;
+    margin-left: 12px;
+}
+
+/* HATA MESAJI */
+
+.message {
+    background: #26321d;
+    border-left: 3px solid #baff00;
+    padding: 11px;
+    margin-bottom: 18px;
+    color: white;
+    font-size: 12px;
+}
+
+/* MOBİL UYUMLULUK */
+
+@media (max-width: 800px) {
+
+    .login-header {
+        height: auto;
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .login-header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .login-main {
+        min-height: calc(100vh - 110px);
+        padding: 30px 5%;
+        justify-content: center;
+    }
+
+    .login-card {
+        padding: 35px 25px;
+    }
+
+    .login-card h1 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .login-card {
+        padding: 28px 19px;
+    }
+
+    .login-card h1 {
+        font-size: 29px;
+    }
+}
