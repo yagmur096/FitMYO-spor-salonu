@@ -1,6 +1,17 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root {
+    /* 5 RENKLİ PALET */
+    --ana: #171A17;
+    --vurgu: #C7F36B;
+    --acik-zemin: #F3F4EF;
+    --kart-zemin: #202720;
+    --ikincil-metin: #777D75;
 
+    /* YAZI TİPLERİ */
+    --font-baslik: 'Manrope', sans-serif;
+    --font-metin: 'DM Sans', sans-serif;
+}
 * {
     margin: 0;
     padding: 0;
@@ -8,7 +19,7 @@
 }
 
 body {
-    font-family: 'DM Sans', sans-serif;
+       font-family: var(--font-metin);
     background: #090d09;
     color: #fff;
     min-height: 100vh;
@@ -27,7 +38,7 @@ body {
 }
 
 .logo {
-    font-family: 'Manrope', sans-serif;
+    font-family: var(--font-baslik);
     font-size: 25px;
     font-weight: 800;
     color: #fff;
@@ -89,7 +100,7 @@ body {
 }
 
 .register-card h1 {
-    font-family: 'Manrope', sans-serif;
+     font-family: var(--font-baslik);
     font-size: 38px;
     line-height: 1.15;
     font-weight: 800;
@@ -183,7 +194,7 @@ body {
 }
 
 .register-button:hover {
-    background: #d0ff45;
+     filter: brightness(1.1);
 }
 
 /* GİRİŞ YÖNLENDİRMESİ */
@@ -257,4 +268,10 @@ body {
     .register-card h1 {
         font-size: 27px;
     }
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--vurgu);
+    outline-offset: 3px;
 }

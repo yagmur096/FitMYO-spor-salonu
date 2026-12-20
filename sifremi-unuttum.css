@@ -1,12 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
 
+:root {
+    /* 5 RENKLİ PALET */
+    --ana: #171A17;
+    --vurgu: #C7F36B;
+    --acik-zemin: #F3F4EF;
+    --kart-zemin: #202720;
+    --ikincil-metin: #777D75;
+
+    /* YAZI TİPLERİ */
+    --font-baslik: 'Manrope', sans-serif;
+    --font-metin: 'DM Sans', sans-serif;
+}
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
-    font-family: Arial, sans-serif;
+    font-family: var(--font-metin);
     min-height: 100vh;
     background:
         linear-gradient(rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.85)),
@@ -26,6 +38,7 @@ body {
 }
 
 .logo {
+    font-family: var(--font-baslik);
     color: #baff00;
     font-size: 26px;
     font-weight: bold;
@@ -68,6 +81,7 @@ nav a:hover {
 }
 
 .reset-card h1 {
+    font-family: var(--font-baslik);
     color: #baff00;
     font-size: 29px;
     text-align: center;
@@ -117,7 +131,7 @@ nav a:hover {
 }
 
 .reset-card button:hover {
-    background: #a2df00;
+   filter: brightness(1.1);
 }
 
 .message {
@@ -159,4 +173,12 @@ nav a:hover {
     .reset-card {
         padding: 35px 25px;
     }
+}
+/* KLAVYE ERİŞİLEBİLİRLİĞİ */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--vurgu);
+    outline-offset: 3px;
 }
