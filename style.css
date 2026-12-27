@@ -327,7 +327,7 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
     min-width: 31px;
     display: inline-grid !important;
     place-items: center;
-    background-color: #C7F36B !important;
+    background-color: #A8D64F !important;
     color: #FFFFFF !important;
     border-radius: 9px;
     font: 800 19px var(--font-baslik);
