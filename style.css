@@ -327,17 +327,17 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
     min-width: 31px;
     display: inline-grid !important;
     place-items: center;
-    background-color: #A8D64F !important;
+
+    background: #8FBF38 !important;
     color: #FFFFFF !important;
+
     border-radius: 9px;
-    font: 800 19px var(--font-baslik);
-    flex-shrink: 0;
     font-family: Arial, sans-serif !important;
     font-size: 19px !important;
     font-weight: 800 !important;
-    color: #FFFFFF !important;
     line-height: 31px;
     text-align: center;
+    flex-shrink: 0;
 }
 .drawer-logo-text {
     color: white;
