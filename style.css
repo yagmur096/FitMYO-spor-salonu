@@ -322,16 +322,17 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 }
 
 .drawer-logo-mark {
-    width: 31px;
-    height: 31px;
-    display: grid;
+    width: 31px !important;
+    height: 31px !important;
+    min-width: 31px;
+    display: inline-grid !important;
     place-items: center;
-    background: var(--green);
-    color: var(--ink);
+    background-color: #C7F36B !important;
+    color: #171A17 !important;
     border-radius: 9px;
     font: 800 19px var(--font-baslik);
+    flex-shrink: 0;
 }
-
 .drawer-logo-text {
     color: white;
     font: 800 25px var(--font-baslik);
