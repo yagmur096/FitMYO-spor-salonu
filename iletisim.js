@@ -73,7 +73,58 @@ contactForm.addEventListener("submit", function(event) {
     status.className = "success";
     contactForm.reset();
 });
- previousFocus.focus();
+ /* =================================
+   FITMYO - MİSAFİR ÜYE PANELİ
+   ================================= */
+
+const openMemberPanel = document.getElementById("openMemberPanel");
+const closeMemberPanel = document.getElementById("closeMemberPanel");
+const guestDrawer = document.getElementById("guestDrawer");
+const drawerBackdrop = document.getElementById("drawerBackdrop");
+
+if (openMemberPanel && closeMemberPanel && guestDrawer && drawerBackdrop) {
+    let previousFocus = null;
+    let closeTimer;
+
+    function openDrawer() {
+        clearTimeout(closeTimer);
+
+        previousFocus = document.activeElement;
+
+        drawerBackdrop.hidden = false;
+
+        requestAnimationFrame(() => {
+            drawerBackdrop.classList.add("is-visible");
+        });
+
+        guestDrawer.classList.add("is-open");
+        guestDrawer.removeAttribute("inert");
+        guestDrawer.setAttribute("aria-hidden", "false");
+
+        openMemberPanel.setAttribute("aria-expanded", "true");
+        document.body.classList.add("drawer-locked");
+
+        closeMemberPanel.focus();
+    }
+
+    function closeDrawer() {
+        if (!guestDrawer.classList.contains("is-open")) return;
+
+        guestDrawer.classList.remove("is-open");
+        guestDrawer.setAttribute("aria-hidden", "true");
+        guestDrawer.setAttribute("inert", "");
+
+        drawerBackdrop.classList.remove("is-visible");
+
+        openMemberPanel.setAttribute("aria-expanded", "false");
+        document.body.classList.remove("drawer-locked");
+
+        closeTimer = setTimeout(() => {
+            drawerBackdrop.hidden = true;
+        }, 350);
+
+        if (previousFocus) {
+            previousFocus.focus();
         }
     }
 
