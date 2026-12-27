@@ -328,7 +328,7 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
     display: inline-grid !important;
     place-items: center;
     background-color: #C7F36B !important;
-    color: #171A17 !important;
+    color: #FFFFFF !important;
     border-radius: 9px;
     font: 800 19px var(--font-baslik);
     flex-shrink: 0;
