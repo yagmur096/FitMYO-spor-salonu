@@ -328,8 +328,8 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
     display: inline-grid !important;
     place-items: center;
 
-    background: var(--green) !important;
-    color: #FFFFFF !important;
+   background: var(--green) !important;
+color: var(--ink) !important;
 
     border-radius: 9px;
     font-family: Arial, sans-serif !important;
