@@ -20,6 +20,11 @@
         <a href="uye-kaydi.php">Kayıt Ol</a>
       </nav>
       <a class="nav-cta" href="#uyelik">Üyeliğini Keşfet <span>↗</span></a>
+      <button class="member-menu-trigger" id="openMemberPanel"
+        type="button" aria-controls="guestDrawer" aria-expanded="false">
+    <span aria-hidden="true">☰</span>
+    Üye Paneli
+</button>
     </div>
   </header>
 
@@ -181,7 +186,107 @@
     </div>
 </section>
   </main>
+<!-- MİSAFİR ÜYE PANELİ -->
+<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
 
+<aside class="guest-drawer" id="guestDrawer"
+       aria-label="Misafir üye paneli"
+       aria-hidden="true" inert>
+
+    <div class="drawer-top">
+        <a class="drawer-logo" href="#anasayfa">F<span>FitMYO</span></a>
+
+        <button class="drawer-close" id="closeMemberPanel"
+                type="button" aria-label="Paneli kapat">×</button>
+    </div>
+
+    <div class="drawer-content">
+
+        <p class="drawer-eyebrow">FITMYO ÜYE PANELİ</p>
+
+        <h2>Merhaba,<br><em>aramıza hoş geldin.</em></h2>
+
+        <p class="drawer-intro">
+            FitMYO deneyimine başlamak için hesabına giriş yapabilir
+            veya hemen üye olabilirsin.
+        </p>
+
+        <div class="drawer-auth-actions">
+            <a class="drawer-login" href="giris.php">
+                Giriş Yap <span>↗</span>
+            </a>
+
+            <a class="drawer-register" href="uye-kaydi.php">
+                Kayıt Ol <span>↗</span>
+            </a>
+        </div>
+
+        <section class="drawer-campaign">
+            <span class="drawer-tag">ÖĞRENCİLERE ÖZEL</span>
+
+            <h3>Öğrenci Üyelik Kampanyası</h3>
+
+            <div class="drawer-price">
+                900 <sup>₺</sup><small>/ ay</small>
+            </div>
+
+            <p>Aktif yaşamına uygun, öğrenci dostu üyelik fırsatı.</p>
+
+            <a href="#uyelik" class="drawer-campaign-link" data-close-drawer>
+                Üyelik detayları ↗
+            </a>
+        </section>
+
+        <section class="drawer-info-block">
+            <div class="drawer-section-heading">
+                <h3>Duyurular</h3>
+                <span>GÜNCEL</span>
+            </div>
+
+            <p class="drawer-announcement">
+                <b>FitMYO'ya hoş geldin!</b>
+                Ders programını incele, sana uygun antrenmanla harekete geç.
+            </p>
+        </section>
+
+        <section class="drawer-info-block">
+            <div class="drawer-section-heading">
+                <h3>Çalışma Saatleri</h3>
+                <span>HAFTA İÇİ / SONU</span>
+            </div>
+
+            <div class="drawer-hours">
+                <span>Pazartesi – Cuma</span>
+                <b>09.00 – 22.00</b>
+            </div>
+
+            <div class="drawer-hours">
+                <span>Cumartesi – Pazar</span>
+                <b>10.00 – 20.00</b>
+            </div>
+        </section>
+
+        <section class="drawer-benefits">
+            <h3>FitMYO'da seni neler bekliyor?</h3>
+
+            <ul>
+                <li>Öğrenci dostu üyelik</li>
+                <li>Farklı seviyelere uygun grup dersleri</li>
+                <li>Enerjik ve samimi spor ortamı</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <div class="drawer-footer">
+        <span>HAREKET SENİNLE BAŞLAR.</span>
+        <a href="#iletisim" data-close-drawer>
+            Bizimle iletişime geç ↗
+        </a>
+    </div>
+
+</aside>
+<!-- MİSAFİR ÜYE PANELİ SONU -->
   <footer class="footer">
     <div class="container footer-top"><a class="logo" href="#anasayfa"><span class="logo-mark">F</span> Fit<span>MYO</span></a><p>Hareket seninle başlar.</p><a class="back-top" href="#anasayfa">Yukarı dön ↑</a></div>
     <div class="container footer-bottom"><span>© 2026 FitMYO Spor Salonu. Tüm hakları saklıdır.</span><span>Adres / Telefon / E-posta bilgileri eklenecek.</span></div>
