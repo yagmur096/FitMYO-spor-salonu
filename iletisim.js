@@ -73,3 +73,24 @@ contactForm.addEventListener("submit", function(event) {
     status.className = "success";
     contactForm.reset();
 });
+ previousFocus.focus();
+        }
+    }
+
+    openMemberPanel.addEventListener("click", openDrawer);
+    closeMemberPanel.addEventListener("click", closeDrawer);
+    drawerBackdrop.addEventListener("click", closeDrawer);
+
+    document.addEventListener("keydown", function(event) {
+        if (
+            event.key === "Escape" &&
+            guestDrawer.classList.contains("is-open")
+        ) {
+            closeDrawer();
+        }
+    });
+
+    guestDrawer.querySelectorAll("[data-close-drawer]").forEach(link => {
+        link.addEventListener("click", closeDrawer);
+    });
+}
