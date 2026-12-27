@@ -335,6 +335,7 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
     font-family: Arial, sans-serif !important;
    font-size: 19px !important;
    font-weight: 800 !important;
+   background-color: #A8D64F !important;
    color: #FFFFFF !important;
    line-height: 31px;
    text-align: center;
