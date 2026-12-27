@@ -332,6 +332,12 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
     border-radius: 9px;
     font: 800 19px var(--font-baslik);
     flex-shrink: 0;
+    font-family: Arial, sans-serif !important;
+   font-size: 19px !important;
+   font-weight: 800 !important;
+   color: #171A17 !important;
+   line-height: 31px;
+   text-align: center;
 }
 .drawer-logo-text {
     color: white;
