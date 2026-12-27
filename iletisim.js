@@ -91,13 +91,16 @@ if (openMemberPanel && closeMemberPanel && guestDrawer && drawerBackdrop) {
 
         previousFocus = document.activeElement;
 
-        drawerBackdrop.hidden = false;
+      drawerBackdrop.hidden = false;
 
-        requestAnimationFrame(() => {
-            drawerBackdrop.classList.add("is-visible");
-        });
+guestDrawer.classList.remove("is-open");
 
+requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+        drawerBackdrop.classList.add("is-visible");
         guestDrawer.classList.add("is-open");
+    });
+});
         guestDrawer.removeAttribute("inert");
         guestDrawer.setAttribute("aria-hidden", "false");
 
