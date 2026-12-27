@@ -315,11 +315,30 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 }
 
 .drawer-logo {
-    font: 800 23px var(--font-baslik);
-    letter-spacing: -1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
 }
 
-.drawer-logo span {
+.drawer-logo-mark {
+    width: 31px;
+    height: 31px;
+    display: grid;
+    place-items: center;
+    background: var(--green);
+    color: var(--ink);
+    border-radius: 9px;
+    font: 800 19px var(--font-baslik);
+}
+
+.drawer-logo-text {
+    color: white;
+    font: 800 25px var(--font-baslik);
+    letter-spacing: -1.5px;
+}
+
+.drawer-logo-text span {
     color: var(--green);
 }
 
